@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://somamindfulness.org/sitemap.xml
