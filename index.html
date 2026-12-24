@@ -4,15 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SOMA — Standardized Open-source Mindfulness Architecture</title>
-<meta name="description" content="SOMA: The first open-source, modular stimulus library providing mechanistically orthogonal active controls and equity-engineered materials for mindfulness RCT research. 88 audio/script assets, CC BY-NC-SA 4.0.">
+<meta name="description" content="SOMA is an open library of 16 mindfulness sessions and 16 matched active controls for research, with audio, scripts and validation data (N = 360). Free for non-commercial use, CC BY-NC-SA 4.0.">
 <link rel="icon" type="image/png" sizes="32x32" href="images/soma-icon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="images/soma-icon-64.png">
 <link rel="apple-touch-icon" sizes="180x180" href="images/soma-icon-180.png">
 <meta name="apple-mobile-web-app-title" content="SOMA">
 <meta property="og:title" content="SOMA — Standardized Open-source Mindfulness Architecture">
-<meta property="og:description" content="The first open-source, modular stimulus library for mechanistic mindfulness research. 88 audio/script assets, equity-engineered, CC BY-NC-SA 4.0.">
+<meta property="og:description" content="16 mindfulness sessions and 16 matched active controls for research: audio, scripts and validation data (N = 360). CC BY-NC-SA 4.0.">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://somamindfulness.org/">
+<meta property="og:url" content="https://somamindfulness.org/">
+<meta property="og:image" content="https://somamindfulness.org/images/soma-library-1600.jpg">
+<meta property="og:image:alt" content="Illustrated library of mindfulness audio tracks, printed scripts and theme cards">
+<meta name="twitter:image" content="https://somamindfulness.org/images/soma-library-1600.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"SOMA: Standardized Open-source Mindfulness Architecture, version 1.0","description":"Sixteen mindfulness sessions and sixteen matched active controls for research, with audio, scripts and validation data from a preregistered trial (N = 360).","url":"https://somamindfulness.org/","sameAs":["https://osf.io/m76cg","https://doi.org/10.17605/OSF.IO/M76CG"],"identifier":"https://doi.org/10.17605/OSF.IO/M76CG","license":"https://creativecommons.org/licenses/by-nc-sa/4.0/","version":"1.0","inLanguage":"en","isAccessibleForFree":true,"creator":[{"@type":"Person","name":"Alessandro Sparacio","identifier":"https://orcid.org/0009-0008-9818-3920"}],"keywords":["mindfulness","active control","stimulus library","randomised controlled trial"]}</script>
+<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SOMA — Standardized Open-source Mindfulness Architecture">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,7 +34,7 @@
   --warm-50:#faf8f5;--warm-100:#f3efe8;--warm-200:#e8e0d4;--warm-300:#d4c7b5;
   --warm-400:#bfab91;--warm-500:#a68e6d;--warm-600:#8a7254;--warm-700:#6b5740;
   --slate-50:#f8f9fa;--slate-100:#f1f3f5;--slate-200:#e9ecef;--slate-300:#dee2e6;
-  --slate-400:#ced4da;--slate-500:#868e96;--slate-600:#495057;--slate-700:#343a40;--slate-800:#212529;--slate-900:#0d1117;
+  --slate-400:#ced4da;--slate-500:#5f666d;--slate-600:#495057;--slate-700:#343a40;--slate-800:#212529;--slate-900:#0d1117;
   --amber-50:#fef9f0;--amber-100:#fdebc8;--amber-200:#fbd98b;--amber-500:#e69b3a;--amber-600:#c47f20;--amber-700:#9a5e0a;
   --font-display:'Instrument Serif',Georgia,serif;
   --font-body:'DM Sans',system-ui,sans-serif;
@@ -503,15 +509,69 @@ details summary:hover{color:var(--sage-700)}
   .equity-callout{grid-template-columns:1fr;gap:1rem;text-align:left}
   .mechanism-grid{grid-template-columns:1fr}
   .nav-logo-tagline{display:none}
-}}
+}
+
+/* sprint 2026-12-24 */
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--sage-800);padding:.75rem 1rem;z-index:1000;font-weight:600}
+.skip:focus{left:.5rem;top:.5rem}
+#main-content:focus,.pair-panel:focus{outline:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--amber-600);outline-offset:2px}
+.nav-link{text-decoration:none;color:var(--slate-700)}
+.section-header p,.theme-desc,.practice-desc{color:var(--slate-700)}
+#pair-pick,#license-section,#m1,#m2,#m3,#m4,#m5{scroll-margin-top:84px}
+.nav-toggle{display:none;font:600 13px var(--font-body,inherit);padding:10px 16px;border:1px solid var(--sage-300);border-radius:var(--r-md);background:#fff;color:var(--sage-800);cursor:pointer}
+.section-label.ctrl,.nav-logo-tagline span:last-child{color:var(--amber-700)}
+.filter-btn.ctrl-filter.active{background:var(--amber-700);border-color:var(--amber-700)}
+.btn-primary{background:var(--sage-600)}
+footer h4,footer h4 *,footer span,.citation-note,.hero figcaption{color:rgba(255,255,255,.72)!important}
+.know{background:var(--amber-50);border:1px solid var(--amber-100,#f0dcb8);border-radius:var(--r-lg);padding:1.5rem 1.75rem;margin:2.5rem 0}
+.know h3{font-family:var(--font-display);font-weight:400;font-size:1.35rem;color:var(--slate-900);margin-bottom:.75rem}
+.know ul{list-style:none;display:grid;gap:.6rem}
+.know li{font-size:14px;line-height:1.6;color:var(--slate-700)}
+.pair-pick{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem}
+.pair-pick a{min-width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--slate-200);border-radius:var(--r-md);background:#fff;color:var(--slate-700);font-weight:600;text-decoration:none}
+.pair-pick a:hover{border-color:var(--sage-500)}
+.pair-pick a[aria-current]{background:var(--sage-700);border-color:var(--sage-700);color:#fff}
+.pair-panel{background:#fff;border:1px solid var(--slate-200);border-radius:var(--r-lg);padding:1.5rem;margin-bottom:2.5rem}
+.pair-panel h3{font-family:var(--font-display);font-weight:400;font-size:1.5rem;color:var(--slate-900)}
+.pair-sub{font-size:13px;color:var(--slate-600);margin:.25rem 0 1rem}
+.pair-two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.pair-side{border-radius:var(--r-md);padding:1rem 1.1rem;background:var(--sage-50)}
+.pair-side.c{background:var(--amber-50)}
+.pair-side h4{font-size:15px;color:var(--slate-900);margin:.15rem 0 .35rem}
+.pair-side p{font-size:13px;line-height:1.55;color:var(--slate-700);margin-bottom:.5rem}
+.pair-side code{font-family:var(--font-mono);font-size:12px;color:var(--slate-700)}
+.pair-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:.75rem}
+.pair-act a,.pair-act button,.pair-cite button{font:600 13px var(--font-body,inherit);min-height:40px;padding:8px 14px;border-radius:var(--r-md);border:1px solid var(--slate-300);background:#fff;color:var(--slate-800);text-decoration:none;cursor:pointer;display:inline-flex;align-items:center}
+.pair-act a:hover,.pair-act button:hover,.pair-cite button:hover{border-color:var(--sage-600)}
+.pair-note{font-size:13px;line-height:1.55;color:var(--slate-700);margin-top:1rem;padding-left:.8rem;border-left:3px solid var(--amber-500)}
+.pair-cite{margin-top:1rem;background:var(--slate-50);border-radius:var(--r-md);padding:1rem}
+.pair-cite p{font-size:13px;line-height:1.6;color:var(--slate-700);margin-bottom:.6rem}
+.table-title{font-family:var(--font-display);font-weight:400;font-size:1.35rem;margin-bottom:.75rem;color:var(--slate-900)}
+.lib-count{font-size:13px;color:var(--slate-600);margin:-1rem 0 1.5rem}
+#library-search::placeholder{color:var(--slate-500)}
+.btn-icon{min-width:40px;min-height:40px}
+.matrix-table th button{all:unset;cursor:pointer;font:inherit;color:inherit}
+.matrix-table th button:focus-visible{outline:2px solid var(--amber-600);outline-offset:2px}
+@media(max-width:900px){
+  .nav-inner{height:auto;min-height:60px;flex-wrap:wrap}
+  .nav-toggle{display:inline-block}
+  .nav-links{display:none;width:100%;flex-direction:column;padding:.25rem 0 .75rem;overflow:visible}
+  .nav-links.open{display:flex}
+  .nav-link{padding:12px 8px;font-size:14px;border-top:1px solid var(--slate-100)}
+  .pair-two{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.fade-up{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main-content" onclick="document.getElementById('main-content').focus();return false">Skip to content</a>
+<noscript><p style="padding:1rem">This site needs JavaScript to show the library. All files are also at <a href="https://osf.io/m76cg">osf.io/m76cg</a>.</p></noscript>
 
 <!-- NAV -->
 <nav aria-label="Main navigation">
   <div class="nav-inner">
-    <a class="nav-logo" onclick="showPage('home')" role="button" tabindex="0" aria-label="SOMA — Standardized Open-source Mindfulness Architecture, home">
+    <a class="nav-logo" href="#home" aria-label="SOMA — Standardized Open-source Mindfulness Architecture, home">
       <div class="nav-logo-mark">
         <img src="images/soma-mark.png" width="34" height="34" alt="">
       </div>
@@ -520,20 +580,21 @@ details summary:hover{color:var(--sage-700)}
         <span class="nav-logo-tagline"><span style="color:var(--slate-500)">Standardized Open-source</span><span>Mindfulness Architecture</span></span>
       </div>
     </a>
-    <div class="nav-links" role="tablist">
-      <button class="nav-link active" data-page="home" onclick="showPage('home')" role="tab">Home</button>
-      <button class="nav-link" data-page="how-to-use" onclick="showPage('how-to-use')" role="tab">How to Use</button>
-      <button class="nav-link" data-page="library" onclick="showPage('library')" role="tab">Library</button>
-      <button class="nav-link" data-page="matrix" onclick="showPage('matrix')" role="tab">Matrix</button>
-      <button class="nav-link" data-page="results" onclick="showPage('results')" role="tab">Results</button>
-      <button class="nav-link" data-page="team" onclick="showPage('team')" role="tab">Team</button>
-      <button class="nav-link" data-page="build" onclick="showPage('build')" role="tab">How It Was Built</button>
-      <button class="nav-link" data-page="methodology" onclick="showPage('methodology')" role="tab">Methodology</button>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links">
+      <a class="nav-link active" data-page="home" href="#home" aria-current="page">Home</a>
+      <a class="nav-link" data-page="how-to-use" href="#how-to-use">How to Use</a>
+      <a class="nav-link" data-page="library" href="#library">Library</a>
+      <a class="nav-link" data-page="matrix" href="#matrix">Matrix</a>
+      <a class="nav-link" data-page="results" href="#results">Results</a>
+      <a class="nav-link" data-page="team" href="#team">Team</a>
+      <a class="nav-link" data-page="build" href="#build">How It Was Built</a>
+      <a class="nav-link" data-page="methodology" href="#methodology">Methodology</a>
     </div>
   </div>
 </nav>
 
-<main id="main-content">
+<main id="main-content" tabindex="-1">
 
 <!-- ═══════════════ HOME ═══════════════ -->
 <div class="page active" id="page-home">
@@ -544,12 +605,12 @@ details summary:hover{color:var(--sage-700)}
       <div class="hero-text">
       <div class="hero-eyebrow">Open Science · Mindfulness Research · CC BY-NC-SA 4.0</div>
       <h1>Bridging <em>Equity</em> and Rigor in Digital Mindfulness</h1>
-      <p class="hero-sub"><strong style="color:rgba(255,255,255,.85);font-weight:600">SOMA</strong> — the <strong style="color:var(--sage-300);font-weight:500">S</strong>tandardized <strong style="color:var(--sage-300);font-weight:500">O</strong>pen-source <strong style="color:var(--sage-300);font-weight:500">M</strong>indfulness <strong style="color:var(--sage-300);font-weight:500">A</strong>rchitecture — is the first modular, open-source stimulus library purpose-built to provide mechanistically orthogonal active controls and equity-engineered materials for mindfulness RCT research.</p>
+      <p class="hero-sub"><strong style="color:rgba(255,255,255,.85);font-weight:600">SOMA</strong> — the <strong style="color:var(--sage-300);font-weight:500">S</strong>tandardized <strong style="color:var(--sage-300);font-weight:500">O</strong>pen-source <strong style="color:var(--sage-300);font-weight:500">M</strong>indfulness <strong style="color:var(--sage-300);font-weight:500">A</strong>rchitecture — is an open library of mindfulness sessions and matched active controls for research. Each pair shares its structure, length and narrator, and differs in where attention goes: sensing experience, or analysing a task.</p>
       <div class="hero-actions">
         <button class="btn-primary" onclick="showPage('how-to-use')">How to Use SOMA →</button>
         <button class="btn-ghost" onclick="showPage('library')">Explore Library</button>
         <button class="btn-ghost" onclick="showPage('results')">Validation Results</button>
-        <a class="btn-ghost" href="https://osf.io/preprints/psyarxiv/cp67b_v1" target="_blank" rel="noopener" style="text-decoration:none">📄 Preprint ↗</a>
+        <a class="btn-ghost" href="https://osf.io/preprints/psyarxiv/cp67b" target="_blank" rel="noopener" style="text-decoration:none">📄 Preprint ↗</a>
       </div>
       </div>
       <figure class="hero-visual">
@@ -625,7 +686,7 @@ details summary:hover{color:var(--sage-700)}
   </div>
 
   <!-- M VS C -->
-  <div class="section-header"><div class="section-label">The Conditionality</div><h2>Mindfulness vs. Active Control</h2><p>Every asset is doubled for scientific rigor. The control is not passive — it is an analytically structured counterpart matched on all non-specific factors. Critically, SOMA's Active Control modules are not limited to mindfulness research: their analytical engagement framework can serve as principled comparators for any intervention whose mechanism involves experiential, bottom-up, or interoceptive processing — including ACT-based protocols, compassion training, and somatic therapies.</p></div>
+  <div class="section-header"><div class="section-label">The Conditionality</div><h2>Mindfulness vs. Active Control</h2><p>Every asset is doubled for scientific rigor. The control is not passive — it is an analytical counterpart matched on duration, structure, narrator and reading level. It is not matched on everything: in the validation trial, participants found it less credible and more demanding. Critically, SOMA's Active Control modules are not limited to mindfulness research: their analytical engagement framework can serve as principled comparators for any intervention whose mechanism involves experiential, bottom-up, or interoceptive processing — including ACT-based protocols, compassion training, and somatic therapies.</p></div>
 
   <figure class="figure-soma fade-up">
     <img src="images/soma-mind-vs-control-1600.jpg" srcset="images/soma-mind-vs-control-900.jpg 900w, images/soma-mind-vs-control-1600.jpg 1600w" sizes="(max-width: 960px) 100vw, 900px" width="1600" height="900" alt="Split illustration: on the left a woman meditates with attention on breath and body sensations; on the right a man sorts and classifies cards at a desk." loading="lazy" decoding="async">
@@ -641,7 +702,7 @@ details summary:hover{color:var(--sage-700)}
     <div class="pillar" style="border-left:3px solid var(--amber-500)">
       <div class="pillar-icon" style="background:var(--amber-50)">🔬</div>
       <h3 style="color:var(--amber-700)">Active Control Condition</h3>
-      <p>Directs attention to <strong>top-down analytical categorization</strong>. Same duration, structure, vocal prosody — differing only on the proposed mechanism. Usable as a comparator for any experiential intervention.</p>
+      <p>Directs attention to <strong>top-down analytical categorization</strong>. Same duration, structure and narrator, with a different object of attention. Usable as a comparator for any experiential intervention.</p>
       <div style="font-family:var(--font-mono);font-size:11px;color:var(--amber-700);margin-top:.75rem;background:var(--amber-50);padding:6px 10px;border-radius:var(--r-sm)">"Identify the sound and classify its source."</div>
     </div>
   </div>
@@ -662,7 +723,7 @@ details summary:hover{color:var(--sage-700)}
     <div class="hyp-card confirmed fade-up">
       <div class="hyp-header"><div class="hyp-id">H2 · Confirmatory</div><div class="hyp-status">✓ Confirmed</div></div>
       <div class="hyp-title">Mechanistic double dissociation</div>
-      <div class="hyp-summary">SMS and AES dissociated as predicted, with extraordinary statistical strength. The dissociation held equally in formal and informal pairings.</div>
+      <div class="hyp-summary">Mindfulness sessions raised state mindfulness (d = 0.59) and controls raised analytical engagement (d = 0.82). The pattern was similar in formal and informal pairings.</div>
       <div class="hyp-stats">
         <div class="hyp-stat"><span class="hyp-stat-label">F (1, 358)</span><span class="hyp-stat-value">185.95</span></div>
         <div class="hyp-stat"><span class="hyp-stat-label">p</span><span class="hyp-stat-value">2.2 × 10<sup>−34</sup></span></div>
@@ -671,7 +732,7 @@ details summary:hover{color:var(--sage-700)}
     <div class="hyp-card exploratory fade-up" style="animation-delay:.06s">
       <div class="hyp-header"><div class="hyp-id">H3 · Exploratory</div><div class="hyp-status">✓ Supported</div></div>
       <div class="hyp-title">Experiential equity across SES</div>
-      <div class="hyp-summary">Low- and High-SES participants experienced SOMA equivalently. The Condition × SES interaction effect size was empirically indistinguishable from zero.</div>
+      <div class="hyp-summary">People with lower and higher education reported similar experience, within the preregistered equivalence bounds. A second analysis by income did not meet the equivalence criterion.</div>
       <div class="hyp-stats">
         <div class="hyp-stat"><span class="hyp-stat-label">Hedges' g</span><span class="hyp-stat-value">−0.07</span></div>
         <div class="hyp-stat"><span class="hyp-stat-label">90% CI</span><span class="hyp-stat-value">[−.25, .10]</span></div>
@@ -680,10 +741,10 @@ details summary:hover{color:var(--sage-700)}
     <div class="hyp-card notsupported fade-up" style="animation-delay:.12s">
       <div class="hyp-header"><div class="hyp-id">H1 · Confirmatory</div><div class="hyp-status">⚠ Not supported</div></div>
       <div class="hyp-title">Credibility equivalence</div>
-      <div class="hyp-summary">A residual credibility gap favouring the Mindfulness condition emerged across all four CEQ items. We interpret this as theoretically informative rather than a simple failure.</div>
+      <div class="hyp-summary">A residual credibility gap favouring the Mindfulness condition emerged across all four CEQ items. Studies using SOMA should measure credibility and report it with their results.</div>
       <div class="hyp-stats">
         <div class="hyp-stat"><span class="hyp-stat-label">g<sub>av</sub></span><span class="hyp-stat-value">0.44 [.26, .61]</span></div>
-        <div class="hyp-stat"><span class="hyp-stat-label">TOST</span><span class="hyp-stat-value">p = .987 (n.s.)</span></div>
+        <div class="hyp-stat"><span class="hyp-stat-label">TOST</span><span class="hyp-stat-value">p = .645</span></div>
       </div>
     </div>
   </div>
@@ -833,10 +894,10 @@ details summary:hover{color:var(--sage-700)}
       <div class="deploy-card-icon">📚</div>
       <div class="deploy-card-tag">Pathway 5</div>
       <h3>Labelled corpus for AI / NLP work</h3>
-      <p>The 88 expert-validated assets constitute a publicly available, mechanistically labelled corpus — every script tagged as experiential or analytical — usable for AI-guided psychoeducational tools, content classifiers, or training data for mindfulness chatbots.</p>
+      <p>The scripts form a publicly available, labelled corpus — every script tagged as experiential or analytical — usable for non-commercial text research such as content classifiers. This applies to the <strong>scripts only</strong>: the recordings feature a named narrator and are not offered for AI training, voice cloning or voice synthesis.</p>
       <div class="deploy-card-example">
         <strong>Possible uses</strong>
-        Train a classifier to detect bottom-up vs. top-down attentional framings; build an LLM-powered triage tool that recommends a SOMA pairing based on participant profile; audit other apps' content for mechanistic clarity using SOMA as ground truth.
+        Train a classifier to detect bottom-up vs. top-down attentional framings; compare the wording of other mindfulness materials with the SOMA scripts.
       </div>
     </div>
 
@@ -863,11 +924,11 @@ details summary:hover{color:var(--sage-700)}
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.75rem;margin-top:.875rem">
           <div style="background:var(--sage-50);border-radius:var(--r-md);padding:.875rem 1rem">
             <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--sage-700);font-weight:600;margin-bottom:.5rem">Pre-register</div>
-            <div style="font-size:12.5px;color:var(--slate-600);line-height:1.65">Register your hypotheses, primary outcomes, and analysis plan before data collection. The SOMA pre-registration at <a href="https://osf.io/m76cg" target="_blank" rel="noopener" style="color:var(--sage-700);font-weight:600">osf.io/m76cg</a> can serve as a template.</div>
+            <div style="font-size:12.5px;color:var(--slate-600);line-height:1.65">Register your hypotheses, primary outcomes, and analysis plan before data collection. The SOMA pre-registration at <a href="https://osf.io/9uar2" target="_blank" rel="noopener" style="color:var(--sage-700);font-weight:600">osf.io/9uar2</a> can serve as a template.</div>
           </div>
           <div style="background:var(--sage-50);border-radius:var(--r-md);padding:.875rem 1rem">
             <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--sage-700);font-weight:600;margin-bottom:.5rem">Power Analysis</div>
-            <div style="font-size:12.5px;color:var(--slate-600);line-height:1.65">Conduct an a priori power analysis for your chosen outcome. The SOMA validation effect sizes (SMS <em>d</em> = 0.59; AES <em>d</em> = 0.81) apply to mechanistic outcomes only — not to downstream clinical or psychological outcomes.</div>
+            <div style="font-size:12.5px;color:var(--slate-600);line-height:1.65">Conduct an a priori power analysis for your chosen outcome. The SOMA validation effect sizes (SMS <em>d</em> = 0.59; AES <em>d</em> = 0.82) apply to mechanistic outcomes only — not to downstream clinical or psychological outcomes.</div>
           </div>
         </div>
       </div>
@@ -994,6 +1055,17 @@ details summary:hover{color:var(--sage-700)}
 
   </div>
 
+  <section class="know" aria-labelledby="know-use">
+    <h3 id="know-use">Know before you use SOMA v1.0</h3>
+    <ul>
+      <li><strong>The controls are less credible.</strong> Measure credibility and expectancy in your sample.</li>
+      <li><strong>Evidence is for the library as a whole.</strong> Estimates for single pairings are imprecise (9–13 people per condition). Include the SMS and AES items as a manipulation check.</li>
+      <li><strong>Tested once, online, in English.</strong> The trial used one session with English-speaking Prolific participants. Clinical groups, other languages and repeated sessions are untested.</li>
+      <li><strong>Mechanism, not benefit.</strong> The trial did not test whether SOMA reduces stress or improves health.</li>
+      <li><strong>Not a full programme.</strong> SOMA does not replace MBSR or MBCT.</li>
+    </ul>
+  </section>
+
   <div style="display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center;margin-top:2rem">
     <button class="btn-primary" onclick="showPage('matrix')">View the Full Matrix →</button>
     <button class="btn-ghost" style="background:var(--slate-100);color:var(--slate-700);border-color:var(--slate-200)" onclick="showPage('library')">Browse the Library</button>
@@ -1003,7 +1075,7 @@ details summary:hover{color:var(--sage-700)}
 
 <!-- ═══════════════ LIBRARY ═══════════════ -->
 <div class="page" id="page-library">
-  <div class="search-bar"><input type="text" id="library-search" placeholder="Search practices, themes, or keywords…" oninput="filterLibrary()" aria-label="Search library"></div>
+  <div class="search-bar"><input type="text" id="library-search" placeholder="Search practices, themes, or keywords…" oninput="filterLibrary()" aria-label="Search the library" aria-describedby="lib-count"></div><p class="lib-count" id="lib-count" role="status"></p>
   <div id="library-content">
     <div class="section-header"><div class="section-label">Module 1 — Thematic Introductions (Mindfulness)</div><h2>Mindfulness Attitudinal Framings</h2><p>Each intro establishes a specific attitudinal "lens" through which the participant engages the subsequent practice. Duration: ~2 minutes.</p></div>
     <div class="themes-grid" id="themes-grid-m"></div>
@@ -1012,7 +1084,7 @@ details summary:hover{color:var(--sage-700)}
     <div class="practices-grid" id="practices-grid-m"></div>
     <div class="section-header"><div class="section-label ctrl">Module 3 — Thematic Introductions (Active Control)</div><h2>Active Control Analytical Framings</h2><p>Each control intro establishes an analytical "lens" structurally matched to its mindfulness counterpart in duration and architecture, but directing top-down categorization rather than experiential sensing.</p></div>
     <div class="themes-grid" id="themes-grid-c"></div>
-    <div class="section-header"><div class="section-label ctrl">Module 4 — Analytical Task Modules (Active Control)</div><h2>Active Control Practice Modules</h2><p>16 ten-minute blocks of top-down analytical instruction, each structurally matched to a mindfulness counterpart on duration, prosody, format, and burden.</p></div>
+    <div class="section-header"><div class="section-label ctrl">Module 4 — Analytical Task Modules (Active Control)</div><h2>Active Control Practice Modules</h2><p>16 ten-minute blocks of top-down analytical instruction, each matched to a mindfulness counterpart on duration, narration and format.</p></div>
     <div class="practices-filter" id="pfilter-c"><button class="filter-btn ctrl-filter active" onclick="filterPractices('all','c',this)">All</button><button class="filter-btn ctrl-filter" onclick="filterPractices('Formal','c',this)">Formal</button><button class="filter-btn ctrl-filter" onclick="filterPractices('Informal','c',this)">Informal</button></div>
     <div class="practices-grid" id="practices-grid-c"></div>
   </div>
@@ -1020,7 +1092,10 @@ details summary:hover{color:var(--sage-700)}
 
 <!-- ═══════════════ MATRIX ═══════════════ -->
 <div class="page" id="page-matrix">
-  <div class="section-header"><div class="section-label">SOMA Validation Matrix</div><h2>Theme and Practice Pairings (A–P)</h2><p>The 16 theme–practice pairings used in the pre-registered Validation RCT (N = 360). Each pairing has a Mindfulness (M) and Active Control (C) version. Click column headers to sort.</p></div>
+  <div class="section-header"><div class="section-label">SOMA Validation Matrix</div><h2>Theme and Practice Pairings (A–P)</h2><p>The 16 theme–practice pairings used in the pre-registered Validation RCT (N = 360). Each pairing has a Mindfulness (M) and Active Control (C) version. Select a pairing to see both sessions, download the files and copy a methods sentence.</p></div>
+  <div class="pair-pick" role="group" aria-label="Choose a pairing" id="pair-pick"></div>
+  <div class="pair-panel" id="pair-panel" tabindex="-1" aria-live="polite"></div>
+  <h3 class="table-title">All 16 pairings</h3>
   <div style="margin-bottom:3.5rem"><div class="matrix-wrapper"><table class="matrix-table" id="matrix-table"></table></div></div>
   <!-- ═══ SOMA USE REGISTRY: slim secondary CTA ═══ -->
   <aside class="reg-callout" aria-labelledby="reg-matrix-title">
@@ -1056,7 +1131,7 @@ details summary:hover{color:var(--sage-700)}
     <div class="hyp-card notsupported fade-up">
       <div class="hyp-header"><div class="hyp-id">H1 · Confirmatory</div><div class="hyp-status">⚠ Not supported</div></div>
       <div class="hyp-title">Credibility equivalence</div>
-      <div class="hyp-summary">The Mindfulness condition was rated as more credible across all four CEQ items, both practice types, and both SES groups — a stable expectancy structure predating the specific exercise delivered. The pre-specified TOST equivalence bounds (±0.40) were not met.</div>
+      <div class="hyp-summary">The Mindfulness condition was rated as more credible across all four CEQ items, both practice types, and both SES groups. The pre-specified equivalence bounds (±0.40) were not met.</div>
       <div class="hyp-stats">
         <div class="hyp-stat"><span class="hyp-stat-label">Effect size</span><span class="hyp-stat-value">g<sub>av</sub> = .44 [.26, .61]</span></div>
         <div class="hyp-stat"><span class="hyp-stat-label">Largest gap</span><span class="hyp-stat-value">CEQ Logic item (d = .43)</span></div>
@@ -1066,17 +1141,17 @@ details summary:hover{color:var(--sage-700)}
     <div class="hyp-card confirmed fade-up" style="animation-delay:.06s">
       <div class="hyp-header"><div class="hyp-id">H2 · Confirmatory</div><div class="hyp-status">✓ Supported</div></div>
       <div class="hyp-title">Mechanistic double dissociation</div>
-      <div class="hyp-summary">Mindfulness participants scored higher on the State Mindfulness Scale (SMS); Active Control participants scored higher on the Analytical Engagement Scale (AES). The cross-over was equally strong in formal and informal pairings, and survived all four pre-specified sensitivity analyses.</div>
+      <div class="hyp-summary">Mindfulness participants scored higher on the State Mindfulness Scale (SMS); Active Control participants scored higher on the Analytical Engagement Scale (AES). The cross-over was of similar size in formal and informal pairings, and did not change when the two participants who failed both comprehension checks were excluded.</div>
       <div class="hyp-stats">
         <div class="hyp-stat"><span class="hyp-stat-label">Interaction F (1, 358)</span><span class="hyp-stat-value">185.95, p = 2.2 × 10<sup>−34</sup></span></div>
-        <div class="hyp-stat"><span class="hyp-stat-label">Bayes Factor</span><span class="hyp-stat-value">BF<sub>10</sub> ≈ 9.5 × 10<sup>63</sup></span></div>
+        <div class="hyp-stat"><span class="hyp-stat-label">Bayes Factor</span><span class="hyp-stat-value">BF<sub>10</sub> ≈ 9.4 × 10<sup>63</sup></span></div>
       </div>
     </div>
 
     <div class="hyp-card exploratory fade-up" style="animation-delay:.12s">
       <div class="hyp-header"><div class="hyp-id">H3 · Pre-specified Exploratory</div><div class="hyp-status">✓ Supported</div></div>
       <div class="hyp-title">Experiential equity across SES strata</div>
-      <div class="hyp-summary">Low-SES and High-SES participants experienced SOMA equivalently on the Semantic Differential composite. Both TOST bounds were met; the Condition × SES interaction was negligible. Equity-engineering eliminated the SES gradient without compromising scientific rigour.</div>
+      <div class="hyp-summary">Participants with lower and higher education gave equivalent ratings on the Semantic Differential composite: both equivalence bounds were met, and the Condition × SES interaction was negligible. An analysis by income (n = 165) showed no significant difference but did not meet the equivalence criterion. The trial cannot show whether the design choices caused the similarity.</div>
       <div class="hyp-stats">
         <div class="hyp-stat"><span class="hyp-stat-label">Hedges' g</span><span class="hyp-stat-value">−0.07, 90% CI [−.25, .10]</span></div>
         <div class="hyp-stat"><span class="hyp-stat-label">Condition × SES η²</span><span class="hyp-stat-value">2.2 × 10<sup>−6</sup></span></div>
@@ -1085,7 +1160,7 @@ details summary:hover{color:var(--sage-700)}
   </div>
 
   <!-- DOUBLE DISSOCIATION DETAIL -->
-  <div class="section-header"><div class="section-label">H2 in Detail</div><h2>The mechanistic double dissociation</h2><p>The cross-over pattern — the empirical signature of mechanistic orthogonality — was consistent across all 16 pairings and both practice types.</p></div>
+  <div class="section-header"><div class="section-label">H2 in Detail</div><h2>The mechanistic double dissociation</h2><p>The cross-over pattern — the empirical signature of mechanistic orthogonality — pointed in the predicted direction in all 16 pairings and both practice types. In 13 of 16 pairings the 95% interval excluded zero; pairings A, C and E did not. Each pairing had only 9–13 participants per condition.</p></div>
 
   <div class="outcome-split">
     <div class="outcome-panel m fade-up">
@@ -1095,15 +1170,15 @@ details summary:hover{color:var(--sage-700)}
       </div>
       <div class="outcome-bars">
         <div class="outcome-bar-row">
-          <div class="outcome-bar-meta"><span class="outcome-bar-label">State Mindfulness Scale (SMS, 1–5)</span><span class="outcome-bar-value">M = 3.09</span></div>
+          <div class="outcome-bar-meta"><span class="outcome-bar-label">State Mindfulness Scale (SMS, 1–5)</span><span class="outcome-bar-value">M = 3.09 (SD = 0.77)</span></div>
           <div class="outcome-bar-track"><div class="outcome-bar-fill sms-m"></div></div>
         </div>
         <div class="outcome-bar-row">
-          <div class="outcome-bar-meta"><span class="outcome-bar-label">Analytical Engagement Scale (AES, 1–5)</span><span class="outcome-bar-value">M = 2.64</span></div>
+          <div class="outcome-bar-meta"><span class="outcome-bar-label">Analytical Engagement Scale (AES, 1–5)</span><span class="outcome-bar-value">M = 2.64 (SD = 1.00)</span></div>
           <div class="outcome-bar-track"><div class="outcome-bar-fill aes-m"></div></div>
         </div>
       </div>
-      <div class="outcome-effect">SMS > AES: <strong>d = 0.60</strong>. Mindfulness participants showed the expected elevation on state mindfulness measures.</div>
+      <div class="outcome-effect">State mindfulness, Mindfulness vs Active Control: <strong>d = 0.59</strong> [0.38, 0.80].</div>
     </div>
 
     <div class="outcome-panel c fade-up" style="animation-delay:.08s">
@@ -1113,46 +1188,58 @@ details summary:hover{color:var(--sage-700)}
       </div>
       <div class="outcome-bars">
         <div class="outcome-bar-row">
-          <div class="outcome-bar-meta"><span class="outcome-bar-label">State Mindfulness Scale (SMS, 1–5)</span><span class="outcome-bar-value">M = 2.62</span></div>
+          <div class="outcome-bar-meta"><span class="outcome-bar-label">State Mindfulness Scale (SMS, 1–5)</span><span class="outcome-bar-value">M = 2.62 (SD = 0.81)</span></div>
           <div class="outcome-bar-track"><div class="outcome-bar-fill sms-c"></div></div>
         </div>
         <div class="outcome-bar-row">
-          <div class="outcome-bar-meta"><span class="outcome-bar-label">Analytical Engagement Scale (AES, 1–5)</span><span class="outcome-bar-value">M = 3.42</span></div>
+          <div class="outcome-bar-meta"><span class="outcome-bar-label">Analytical Engagement Scale (AES, 1–5)</span><span class="outcome-bar-value">M = 3.42 (SD = 0.89)</span></div>
           <div class="outcome-bar-track"><div class="outcome-bar-fill aes-c"></div></div>
         </div>
       </div>
-      <div class="outcome-effect">AES > SMS: <strong>d = 0.81</strong>. Active Control participants showed the predicted elevation on analytical engagement measures.</div>
+      <div class="outcome-effect">Analytical engagement, Active Control vs Mindfulness: <strong>d = 0.82</strong> [0.60, 1.03].</div>
     </div>
   </div>
 
-  <div class="alert-bar" style="margin-bottom:2.5rem;background:var(--sage-50);border-color:var(--sage-100)"><span>✓</span><span>The dissociation was equally strong in <strong>formal</strong> pairings (F(1,179) = 93.85, η²<sub>G</sub> = .129) and <strong>informal</strong> pairings (F(1,177) = 92.29, η²<sub>G</sub> = .107) — confirming the library works across the full range of practice types and difficulty tiers.</span></div>
+  <div class="alert-bar" style="margin-bottom:2.5rem;background:var(--sage-50);border-color:var(--sage-100)"><span>✓</span><span>The dissociation was of similar size in <strong>formal</strong> pairings (F(1,179) = 93.85, η²<sub>G</sub> = .129) and <strong>informal</strong> pairings (F(1,177) = 92.29, η²<sub>G</sub> = .107).</span></div>
 
   <!-- MECHANISM ID -->
-  <div class="section-header"><div class="section-label">Convergent Evidence</div><h2>Participants correctly identified their condition's mechanism</h2><p>After completing the audio, participants labelled the cognitive mechanism they had been engaging — providing instrument-independent corroboration of mechanistic separation.</p></div>
+  <div class="section-header"><div class="section-label">Convergent Evidence</div><h2>Most participants identified their condition's mechanism</h2><p>After completing the audio, participants labelled the cognitive mechanism they had been engaging — a separate check on whether the two conditions felt different. More than a third of control participants still called the exercise experiential.</p></div>
 
   <div class="mechanism-card fade-up">
     <div class="mechanism-grid">
       <div class="mech-side m-side">
         <div class="mech-side-title">Mindfulness → "Experiential Awareness"</div>
         <div class="mech-side-stat">76.9%</div>
-        <div class="mech-side-desc">χ²(1) = 368.58, p &lt; .001. Confidence: M = 78.5%. Near-zero misidentification of an analytical mechanism (&lt;2%).</div>
+        <div class="mech-side-desc">χ²(1) = 368.58, p &lt; .001. Confidence: M = 78.5% (SD = 18.4). Near-zero misidentification of an analytical mechanism (&lt;2%).</div>
       </div>
       <div class="mech-side c-side">
         <div class="mech-side-title">Active Control → "Analytical Thinking"</div>
         <div class="mech-side-stat">56.2%</div>
-        <div class="mech-side-desc">χ²(1) = 145.62, p &lt; .001. Confidence: M = 73.7%. The 36.5% selecting "Experiential Awareness" is consistent with the Attentional Object Shift principle — analytical absorption shares surface phenomenology with experiential awareness.</div>
+        <div class="mech-side-desc">χ²(1) = 145.62, p &lt; .001. Confidence: M = 73.7% (SD = 21.9). The 36.5% selecting "Experiential Awareness" is consistent with the Attentional Object Shift principle — analytical absorption shares surface phenomenology with experiential awareness.</div>
       </div>
     </div>
   </div>
 
   <!-- H1 INTERPRETATION -->
-  <div class="section-header"><div class="section-label">Interpretation</div><h2>The H1 credibility gap: transparent, not fatal</h2></div>
+  <div class="section-header"><div class="section-label">Interpretation</div><h2>What the credibility gap means for your study</h2></div>
 
   <div class="discussion-section fade-up">
-    <h3>Why the credibility gap does not undermine the double dissociation</h3>
-    <p>The CEQ assesses anticipated future therapeutic benefit — a forward-looking judgment susceptible to pre-existing cultural beliefs about mindfulness. The SMS and AES assess in-session mechanism engagement. These two things dissociate cleanly, and the pattern runs in the direction that refutes a demand characteristics account: Active Control participants scored <em>higher</em> on the AES despite rating the exercise as <em>less</em> credible. If expectancy were inflating responses, the Mindfulness condition should dominate both measures. It does not.</p>
-    <p>The Active Control was also rated as more cognitively demanding (d = 0.40), consistent with top-down analytical processing being effortful — which may compound the credibility gap independently of the exercise's perceived therapeutic logic. Instruction clarity ratings did not differ between conditions, suggesting the exercises were broadly comprehensible. Future iterations can address the gap through cover story refinement and titrated task density without altering the library's mechanistic architecture.</p>
+    <h3>The gap does not explain the double dissociation, but it matters for other outcomes</h3>
+    <p>Participants rated the mindfulness sessions as more credible (M = 6.46, SD = 1.77) than the controls (M = 5.58, SD = 2.20). A general preference for mindfulness would not produce the main result: control participants scored <em>higher</em> on analytical engagement although they found the exercise <em>less</em> credible.</p>
+    <p>The gap does matter when your outcome depends on expectations, such as self-reported stress or wellbeing. An advantage for mindfulness could then partly reflect its higher credibility. Measure credibility and expectancy in your own sample, and report them with your outcomes.</p>
+    <p>The control was also rated as more demanding (d = 0.40). Demand alone does not explain the gap: within the control condition, people who found it more demanding rated it as <em>more</em> credible.</p>
   </div>
+
+  <section class="know" aria-labelledby="know-results">
+    <h3 id="know-results">Know before you use SOMA v1.0</h3>
+    <ul>
+      <li><strong>The controls are less credible.</strong> Measure credibility and expectancy in your sample.</li>
+      <li><strong>Evidence is for the library as a whole.</strong> Estimates for single pairings are imprecise (9–13 people per condition). Include the SMS and AES items as a manipulation check.</li>
+      <li><strong>Tested once, online, in English.</strong> The trial used one session with English-speaking Prolific participants. Clinical groups, other languages and repeated sessions are untested.</li>
+      <li><strong>Mechanism, not benefit.</strong> The trial did not test whether SOMA reduces stress or improves health.</li>
+      <li><strong>Not a full programme.</strong> SOMA does not replace MBSR or MBCT.</li>
+    </ul>
+  </section>
 
   <!-- LINKS -->
   <div style="display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center;margin-top:2.5rem">
@@ -1181,7 +1268,7 @@ details summary:hover{color:var(--sage-700)}
       <div class="team-name">Alessandro Sparacio, Ph.D.</div>
       <div class="team-role">Principal Investigator · Corresponding Author</div>
       <div class="team-affiliation">A*STAR Institute for Human Development and Potential (IHDP), Singapore</div>
-      <div class="team-contribution"><strong>Research expertise:</strong> Meta-science, stress regulation, and mental health. Lead author of a prior multi-site randomized controlled trial on self-administered mindfulness interventions for stress reduction published in <em>Nature Human Behaviour</em> (<em>N</em> = 2,239 across 37 sites) — the largest pre-registered test to date of brief, self-administered mindfulness for stress reduction, and the work whose findings motivated SOMA's design.<br><strong>CRediT:</strong> Conceptualization, Methodology, Project Administration, Writing – Original Draft, Formal Analysis, Writing – Review &amp; Editing.</div>
+      <div class="team-contribution"><strong>Research expertise:</strong> Meta-science, stress regulation, and mental health. Lead author of a prior multi-site randomized controlled trial on self-administered mindfulness interventions for stress reduction published in <em>Nature Human Behaviour</em> (<em>N</em> = 2,239 across 37 sites), the work that motivated SOMA's design.<br><strong>CRediT:</strong> Conceptualization, Methodology, Project Administration, Writing – Original Draft, Formal Analysis, Writing – Review &amp; Editing.</div>
       <div class="team-links">
         <a class="team-link" href="https://sparacioalessandro.com" target="_blank" rel="noopener">↗ Website</a>
         <a class="team-link" href="https://orcid.org/0009-0008-9818-3920" target="_blank" rel="noopener">↗ ORCID</a>
@@ -1217,7 +1304,7 @@ details summary:hover{color:var(--sage-700)}
       <div class="team-name">Christoph Spiessens</div>
       <div class="team-role">Script Development · Supervisor · Audio Narrator</div>
       <div class="team-affiliation">Christoph Spiessens Coaching Solutions, Manchester, UK</div>
-      <div class="team-contribution"><strong>Qualification:</strong> MA in Teaching Mindfulness, Bangor University; mindfulness teacher supervisor.<br><strong>Specialist expertise:</strong> Author of <em>Neurodiversity Tips for Mindfulness Teachers</em>; specialist expertise in neurodiversity-affirming, trauma-sensitive, and LGBTQIA+-inclusive script design. Served as audio narrator for all 88 SOMA assets — providing <em>a priori</em> cross-cultural validation of the vocal delivery (same narrator as in a prior multi-site mindfulness trial, <em>N</em> = 2,239 across 37 sites).<br><strong>CRediT:</strong> Materials Development (Mindfulness Script Development, Audio Narration).</div>
+      <div class="team-contribution"><strong>Qualification:</strong> MA in Teaching Mindfulness, Bangor University; mindfulness teacher supervisor.<br><strong>Specialist expertise:</strong> Author of <em>Neurodiversity Tips for Mindfulness Teachers</em>; specialist expertise in neurodiversity-affirming, trauma-sensitive, and LGBTQIA+-inclusive script design. Served as audio narrator for all 88 SOMA assets (same narrator as in a prior multi-site mindfulness trial, <em>N</em> = 2,239 across 37 sites).<br><strong>CRediT:</strong> Materials Development (Mindfulness Script Development, Audio Narration).</div>
     </div>
     <div class="team-card committee">
       <div class="team-name">Ted Meissner</div>
@@ -1259,10 +1346,10 @@ details summary:hover{color:var(--sage-700)}
   <div class="build-grid">
     <div class="build-card"><h3>👥 Expert Committee Co-Design</h3><p>An international working group of two research scientists (AS, JD) and three certified MBSR instructors (EL, CS, TM) collaboratively developed script content, structural equivalence standards, and pedagogical ordering. All foundational design decisions were established before any computational tools were employed. The committee brought specialist expertise in delivering mindfulness to diverse, underserved, and neurodiverse populations.</p></div>
     <div class="build-card"><h3>🔍 Semantic Compliance Audit</h3><p>GPT-4o (temperature = 0.0) audited all 16 Active Control scripts against four operationalised criteria — Mechanism Purity, SES Safety, Radical Modularity, and Linguistic Accessibility — in fully stateless, independent API calls. Used as a development flag-raising tool: the committee reviewed all flagged items and decided on revisions.</p></div>
-    <div class="build-card"><h3>🤖 Synthetic Stress-Test (Phase 4 → 5)</h3><p>Two-phase quality control. Phase 4 (pre-revision; GPT-4o-mini, N = 256) identified scripts requiring redesign and informed iterative revision. Phase 5 (post-finalisation; gpt-5.4, N = 3,200) confirmed <strong>0% leakage</strong> across all 16 finalised control scripts. Treated throughout as a linguistic quality-control filter, not a substitute for human data.</p></div>
+    <div class="build-card"><h3>🤖 Synthetic Stress-Test (Phase 4 → 5)</h3><p>Two-phase quality control. Phase 4 (pre-revision; GPT-4o-mini, N = 256) identified scripts requiring redesign and informed iterative revision. Phase 5 (post-finalisation; gpt-5.4, N = 3,200) classed none of 1,600 control evaluations as experiential. Synthetic personas separated the conditions more sharply than people did later. Treated throughout as a linguistic quality-control filter, not a substitute for human data.</p></div>
     <div class="build-card"><h3>🔄 Attentional Object Shift Redesign</h3><p>Phase 4 revealed the central methodological insight: mechanistic orthogonality requires redirecting the cognitive task itself, not merely substituting vocabulary. Nine control scripts were systematically redesigned to redirect attention from shared experiential anchors (breath, body, eating) to external or procedural targets while preserving motor equivalence.</p></div>
     <div class="build-card"><h3>📖 Cognitive Scaffolding</h3><p>The 16 practices are organized into a three-tier scaffold based on the expert committee's clinical assessment of cognitive and interoceptive demands. Tier 1 establishes basic attention anchoring; Tier 2 introduces nuanced practices; Tier 3 addresses advanced interoception and affective observation. The structure reflects best practice for scaffolding naïve learners but is non-binding.</p></div>
-    <div class="build-card"><h3>🎙️ Audio Standardization</h3><p>All 88 assets recorded by the same certified instructor (CS) — same narrator as a prior large-scale multi-site trial (N = 2,239, 37 sites), providing <em>a priori</em> cross-cultural validation. Recording standard: warm-professional tone, 100–110 wpm pacing, standardized pause hierarchy (Short = 10 s, Long = 20–30 s, Final = 20 s), three-file delivery format (Intro, Practice, Full Session).</p></div>
+    <div class="build-card"><h3>🎙️ Audio Standardization</h3><p>All 88 assets recorded by the same certified instructor (CS) — same narrator as a prior large-scale multi-site trial (N = 2,239, 37 sites). Recording standard: warm-professional tone, 100–110 wpm pacing, standardized pause hierarchy (Short = 10 s, Long = 20–30 s, Final = 20 s), three-file delivery format (Intro, Practice, Full Session).</p></div>
   </div>
 
   <div style="margin-top:2.5rem">
@@ -1283,7 +1370,7 @@ details summary:hover{color:var(--sage-700)}
     <div class="citation-box" id="citation-text">
       <button class="copy-btn" onclick="copyCitation(this)">Copy</button>
       Sparacio, A., Ropovik, I., Davies, J., Lee, E., Meissner, T., Spiessens, C., Rodriguez, A., &amp; Eriksson, J. G. (2026). The Standardized Open-source Mindfulness Architecture (SOMA): A Modular, Equity-Engineered Stimulus Library for Mechanistic Mindfulness Research. OSF. https://osf.io/m76cg
-      <div class="citation-note">⚠ Tentative citation — manuscript under review. <a href="https://osf.io/preprints/psyarxiv/cp67b_v1" target="_blank" rel="noopener" style="color:var(--sage-300)">Read the preprint ↗</a> · Validation RCT pre-registered on <a href="https://osf.io/m76cg" target="_blank" rel="noopener" style="color:var(--sage-300)">OSF</a> and ClinicalTrials.gov (NCT07556744).</div>
+      <div class="citation-note">⚠ Tentative citation — manuscript under review. <a href="https://osf.io/preprints/psyarxiv/cp67b" target="_blank" rel="noopener" style="color:var(--sage-300)">Read the preprint ↗</a> · Validation RCT pre-registered on <a href="https://osf.io/9uar2" target="_blank" rel="noopener" style="color:var(--sage-300)">OSF</a> and ClinicalTrials.gov (NCT07556744).</div>
     </div>
   </div>
 
@@ -1304,11 +1391,11 @@ details summary:hover{color:var(--sage-700)}
 <div class="page" id="page-methodology">
   <div class="methodology-layout">
     <nav class="method-nav" aria-label="Methodology navigation">
-      <a class="method-nav-item active" onclick="scrollToSection('m1',event)">Structural Equivalence</a>
-      <a class="method-nav-item" onclick="scrollToSection('m2',event)">Mechanistic Orthogonality</a>
-      <a class="method-nav-item" onclick="scrollToSection('m3',event)">Intervention Design</a>
-      <a class="method-nav-item" onclick="scrollToSection('m4',event)">Equity by Design</a>
-      <a class="method-nav-item" onclick="scrollToSection('m5',event)">Validation Study</a>
+      <a class="method-nav-item active" href="#m1" onclick="scrollToSection('m1',event);return false">Structural Equivalence</a>
+      <a class="method-nav-item" href="#m2" onclick="scrollToSection('m2',event);return false">Mechanistic Orthogonality</a>
+      <a class="method-nav-item" href="#m3" onclick="scrollToSection('m3',event);return false">Intervention Design</a>
+      <a class="method-nav-item" href="#m4" onclick="scrollToSection('m4',event);return false">Equity by Design</a>
+      <a class="method-nav-item" href="#m5" onclick="scrollToSection('m5',event);return false">Validation Study</a>
     </nav>
     <div>
       <div class="method-section" id="m1">
@@ -1327,7 +1414,7 @@ details summary:hover{color:var(--sage-700)}
       </div>
       <div class="method-section" id="m2">
         <h2>Principle 2: Mechanistic Orthogonality</h2>
-        <p>The Active Control is designed as Analytical Training. While mindfulness cultivates direct bottom-up sensing, the control directs top-down categorization and analytical verification. This design produces a predicted double dissociation: mindfulness participants score higher on the State Mindfulness Scale (SMS), while control participants score higher on the Analytical Engagement Scale (AES), with both conditions scoring equivalently on the Credibility/Expectancy Questionnaire (CEQ).</p>
+        <p>The Active Control is designed as Analytical Training. While mindfulness cultivates direct bottom-up sensing, the control directs top-down categorization and analytical verification. This design produces a predicted double dissociation: mindfulness participants score higher on the State Mindfulness Scale (SMS), while control participants score higher on the Analytical Engagement Scale (AES), with both conditions expected to score equivalently on the Credibility/Expectancy Questionnaire (CEQ). The first two predictions were supported; credibility equivalence was not.</p>
         <div class="method-callout">
           <strong>Attentional Object Shift Principle</strong>
           <p>Mechanistic orthogonality requires redirecting the <em>cognitive task itself</em>, not merely substituting vocabulary. Analytical vocabulary applied to the same sensory focus (breath, body, walking) produces leakage. The control task must redirect attention to external, procedural, or measurement-based targets while preserving motor equivalence where possible.</p>
@@ -1355,7 +1442,7 @@ details summary:hover{color:var(--sage-700)}
       <div class="method-section" id="m5">
         <h2>Principle 5: Validation Study Design</h2>
         <p>A pre-registered RCT (N = 360, Anglophone Prolific sample with quota-sampled high-/low-SES strata) tests three hypotheses: structural equivalence (H1: CEQ TOST, d = ±0.40), mechanistic orthogonality (H2: 2 × 2 Condition × Measure interaction), and SES-related accessibility (H3: exploratory). The Validation RCT serves as empirical proof-of-concept for the library.</p>
-        <div class="method-callout"><strong>Full Study Documentation</strong><p>Pre-registration (OSF: osf.io/m76cg; ClinicalTrials.gov: NCT07556744), analysis plan, stimuli, and all supplementary materials available at: <a href="https://osf.io/m76cg" target="_blank" rel="noopener" style="color:var(--sage-700);font-weight:600">osf.io/m76cg →</a></p></div>
+        <div class="method-callout"><strong>Full Study Documentation</strong><p>Pre-registration (OSF: osf.io/9uar2; ClinicalTrials.gov: NCT07556744), analysis plan, stimuli, and all supplementary materials available at: <a href="https://osf.io/m76cg" target="_blank" rel="noopener" style="color:var(--sage-700);font-weight:600">osf.io/m76cg →</a></p></div>
       </div>
     </div>
   </div>
@@ -1366,14 +1453,14 @@ details summary:hover{color:var(--sage-700)}
 <footer>
   <div class="footer-inner">
     <div class="footer-brand"><div class="footer-brand-row"><img src="images/soma-mark.png" width="40" height="40" alt="" loading="lazy"><h3>SOMA Framework</h3></div><p>An international open-science initiative bridging the equity gap in mindfulness research through rigorously standardised, freely available materials.</p></div>
-    <div><h4>Repository</h4><a href="https://osf.io/preprints/psyarxiv/cp67b_v1" target="_blank" rel="noopener">Preprint ↗</a><a href="https://osf.io/m76cg" target="_blank" rel="noopener">OSF Repository ↗</a><a href="https://github.com/SparacioAlessandro/SOMA" target="_blank" rel="noopener">GitHub ↗</a><a href="https://clinicaltrials.gov/study/NCT07556744" target="_blank" rel="noopener">ClinicalTrials.gov ↗</a></div>
-    <div><h4>Resources</h4><a href="#" onclick="showPage('how-to-use');return false">How to Use SOMA</a><a href="#" onclick="showPage('results');return false">Validation Results</a><a href="#" onclick="showPage('team');return false">Team</a><a href="#" onclick="showPage('build');return false">How It Was Built</a><a href="#" onclick="showPage('methodology');return false">Methodology</a><a href="#" onclick="showPage('build');setTimeout(()=>document.getElementById('license-section').scrollIntoView({behavior:'smooth'}),100);return false">License &amp; Terms</a><a class="reg-footer-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyZkRdwa8DGj1fvbUCmC82gZVargCril6irBmLbGKD0cgEXg/viewform" target="_blank" rel="noopener noreferrer" data-registry-cta="footer" aria-label="Register a SOMA study (opens in a new tab)">Register a SOMA study ↗</a></div>
+    <div><h4>Repository</h4><a href="https://osf.io/preprints/psyarxiv/cp67b" target="_blank" rel="noopener">Preprint ↗</a><a href="https://osf.io/m76cg" target="_blank" rel="noopener">OSF Repository ↗</a><a href="https://github.com/SparacioAlessandro/SOMA" target="_blank" rel="noopener">GitHub ↗</a><a href="https://clinicaltrials.gov/study/NCT07556744" target="_blank" rel="noopener">ClinicalTrials.gov ↗</a></div>
+    <div><h4>Resources</h4><a href="#how-to-use">How to Use SOMA</a><a href="#results">Validation Results</a><a href="#team">Team</a><a href="#build">How It Was Built</a><a href="#methodology">Methodology</a><a href="#license">License &amp; Terms</a><a class="reg-footer-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeyZkRdwa8DGj1fvbUCmC82gZVargCril6irBmLbGKD0cgEXg/viewform" target="_blank" rel="noopener noreferrer" data-registry-cta="footer" aria-label="Register a SOMA study (opens in a new tab)">Register a SOMA study ↗</a></div>
   </div>
   <div class="footer-bottom"><span>© 2026 SOMA Research Consortium</span><span style="font-family:var(--font-mono);font-size:10px;color:rgba(255,255,255,.25)">CC BY-NC-SA 4.0</span></div>
 </footer>
 
 <script>
-const BASE='https://SparacioAlessandro.github.io/SOMA/';
+const BASE=''; // same-origin paths, so the browser saves files instead of opening them
 
 const M_THEMES=[
 {id:'SOMA-M-T01A',title:'Being (A)',attitude:'Being',emoji:'🌅',desc:'Introduces Being by contrasting it with "automatic pilot" — moving through daily life physically present but mentally elsewhere. Uses the metaphor of a traveler pausing to notice the texture of a familiar street for the first time.'},
@@ -1464,16 +1551,16 @@ const MATRIX=[
 
 // ═══ RENDER ═══
 function themeCard(t,isCtrl){
-  const dl=`<a class="btn-icon btn-icon-pdf" href="${BASE}pdfs/${t.id}.pdf" download onclick="trackDl('pdf','${t.id}')" title="Download PDF script">📄</a><button class="btn-icon ${isCtrl?'btn-icon-play-c':'btn-icon-play'}" onclick="togglePlay('${t.id}',this)" title="Listen in browser">▶</button><a class="btn-icon ${isCtrl?'btn-icon-play-c':'btn-icon-play'}" href="${BASE}audios/${t.id}.mp3" download onclick="trackDl('audio','${t.id}')" title="Download audio file">⬇</a>`;
+  const dl=`<a class="btn-icon btn-icon-pdf" href="${BASE}pdfs/${t.id}.pdf" download onclick="trackDl('pdf','${t.id}')" aria-label="Download PDF script, ${t.id}" title="Download PDF script">📄</a><button class="btn-icon ${isCtrl?'btn-icon-play-c':'btn-icon-play'}" onclick="togglePlay('${t.id}',this)" aria-label="Listen, ${t.id}" title="Listen in browser">▶</button><a class="btn-icon ${isCtrl?'btn-icon-play-c':'btn-icon-play'}" href="${BASE}audios/${t.id}.mp3" download onclick="trackDl('audio','${t.id}')" aria-label="Download audio, ${t.id}" title="Download audio file">⬇</a>`;
   const meta=t.words?`<div style="display:flex;gap:.75rem;font-size:11px;color:var(--slate-500);margin-bottom:.75rem;flex-wrap:wrap"><span>📝 ${t.words} words</span><span>⏱ ~2 min</span></div>`:'';
-  return `<div class="theme-card ${isCtrl?'ctrl-card':''}" data-search="${t.title} ${t.attitude} ${t.desc}"><div class="theme-card-header"><div class="theme-emoji ${isCtrl?'ctrl-emoji':''}">${t.emoji}</div><div class="theme-meta"><div class="theme-code">${t.id}</div><div class="theme-title">${t.title}</div><div class="theme-variant ${isCtrl?'ctrl-tag':''}">${isCtrl?'Analytical Framing':'Attitudinal Framing'}</div></div></div><div class="theme-card-body"><p class="theme-desc">${t.desc}</p>${meta}<div class="theme-actions">${dl}</div></div></div>`;
+  return `<div class="theme-card ${isCtrl?'ctrl-card':''}" data-search="${t.id} ${t.title} ${t.attitude} ${t.desc}"><div class="theme-card-header"><div class="theme-emoji ${isCtrl?'ctrl-emoji':''}">${t.emoji}</div><div class="theme-meta"><div class="theme-code">${t.id}</div><div class="theme-title">${t.title}</div><div class="theme-variant ${isCtrl?'ctrl-tag':''}">${isCtrl?'Analytical Framing':'Attitudinal Framing'}</div></div></div><div class="theme-card-body"><p class="theme-desc">${t.desc}</p>${meta}<div class="theme-actions">${dl}</div></div></div>`;
 }
 
 function practiceCard(p,isCtrl){
   const pdfCode=p.pdfId||p.id;
-  const dl=`<a class="btn-icon btn-icon-pdf" href="${BASE}pdfs/${pdfCode}.pdf" download onclick="trackDl('pdf','${pdfCode}')" title="Download PDF script">📄</a><button class="btn-icon ${isCtrl?'btn-icon-play-c':'btn-icon-play'}" onclick="togglePlay('${p.id}',this)" title="Listen in browser">▶</button><a class="btn-icon ${isCtrl?'btn-icon-play-c':'btn-icon-play'}" href="${BASE}audios/${p.id}.mp3" download onclick="trackDl('audio','${p.id}')" title="Download audio file">⬇</a>`;
+  const dl=`<a class="btn-icon btn-icon-pdf" href="${BASE}pdfs/${pdfCode}.pdf" download onclick="trackDl('pdf','${pdfCode}')" aria-label="Download PDF script, ${p.id}" title="Download PDF script">📄</a><button class="btn-icon ${isCtrl?'btn-icon-play-c':'btn-icon-play'}" onclick="togglePlay('${p.id}',this)" aria-label="Listen, ${p.id}" title="Listen in browser">▶</button><a class="btn-icon ${isCtrl?'btn-icon-play-c':'btn-icon-play'}" href="${BASE}audios/${p.id}.mp3" download onclick="trackDl('audio','${p.id}')" aria-label="Download audio, ${p.id}" title="Download audio file">⬇</a>`;
   const tier=p.tier?`<span>📚 ${p.tier}</span>`:'';
-  return `<div class="practice-card ${isCtrl?'ctrl-card':''}" data-format="${p.format}" data-search="${p.title} ${p.format} ${p.desc}"><div class="practice-thumb ${isCtrl?'c-thumb':'m-thumb'}">${p.emoji}</div><div class="practice-card-body"><div class="practice-code">${p.id}</div><div class="practice-title">${p.title}</div><div class="practice-format-tag ${isCtrl?'c-tag':'m-tag'}">${p.format}</div><p class="practice-desc">${p.desc}</p><div class="practice-meta"><span>📖 ${p.grade}</span><span>⏱ ~10 min</span>${tier}</div><div class="practice-actions">${dl}</div></div></div>`;
+  return `<div class="practice-card ${isCtrl?'ctrl-card':''}" data-format="${p.format}" data-search="${p.id} ${p.title} ${p.format} ${p.tier||''} ${p.desc}"><div class="practice-thumb ${isCtrl?'c-thumb':'m-thumb'}">${p.emoji}</div><div class="practice-card-body"><div class="practice-code">${p.id}</div><div class="practice-title">${p.title}</div><div class="practice-format-tag ${isCtrl?'c-tag':'m-tag'}">${p.format}</div><p class="practice-desc">${p.desc}</p><div class="practice-meta"><span>📖 ${p.grade}</span><span>⏱ ~10 min</span>${tier}</div><div class="practice-actions">${dl}</div></div></div>`;
 }
 
 function renderLibrary(){
@@ -1483,18 +1570,21 @@ function renderLibrary(){
   document.getElementById('practices-grid-c').innerHTML=C_PRACTICES.map(p=>practiceCard(p,true)).join('');
 }
 
+const EMPTY='<p class="lib-count">No match.</p>';
 function filterPractices(format,cond,btn){
   const fid=cond==='m'?'pfilter-m':'pfilter-c',gid=cond==='m'?'practices-grid-m':'practices-grid-c';
   document.querySelectorAll(`#${fid} .filter-btn`).forEach(b=>b.classList.remove('active'));btn.classList.add('active');
   const data=cond==='m'?M_PRACTICES:C_PRACTICES,filtered=format==='all'?data:data.filter(p=>p.format===format);
   document.getElementById(gid).innerHTML=filtered.map(p=>practiceCard(p,cond==='c')).join('');
+  filterLibrary();
 }
 
 function filterLibrary(){
-  const q=document.getElementById('library-search').value.toLowerCase();
+  const q=document.getElementById('library-search').value.trim().toLowerCase();let n=0;
   document.querySelectorAll('#library-content [data-search]').forEach(el=>{
-    el.style.display=!q||el.dataset.search.toLowerCase().includes(q)?'':'none';
+    const hit=!q||el.dataset.search.toLowerCase().includes(q);el.style.display=hit?'':'none';if(hit)n++;
   });
+  document.getElementById('lib-count').textContent=q?(n?`${n} of 56 modules match “${q}”.`:`No module matches “${q}”. Try a theme, a practice or a code such as P06.`):'56 modules: 24 introductions and 32 practices. For full sessions, open the Matrix.';
 }
 
 // ═══ MATRIX ═══
@@ -1502,36 +1592,65 @@ let matrixSort={col:null,asc:true};
 function renderMatrix(){
   const data=[...MATRIX];
   if(matrixSort.col){data.sort((a,b)=>{const v=a[matrixSort.col]<b[matrixSort.col]?-1:a[matrixSort.col]>b[matrixSort.col]?1:0;return matrixSort.asc?v:-v;});}
+  const ariaSort=c=>matrixSort.col===c?(matrixSort.asc?'ascending':'descending'):'none';
   const arrow=c=>matrixSort.col===c?(matrixSort.asc?'↑':'↓'):'↕';
   document.getElementById('matrix-table').innerHTML=`<thead><tr>
-    <th onclick="sortMatrix('letter')">ID <span class="sort-arrow">${arrow('letter')}</span></th>
-    <th onclick="sortMatrix('theme')">M Theme <span class="sort-arrow">${arrow('theme')}</span></th>
-    <th onclick="sortMatrix('mPractice')">M Practice <span class="sort-arrow">${arrow('mPractice')}</span></th>
-    <th onclick="sortMatrix('cTheme')">C Theme <span class="sort-arrow">${arrow('cTheme')}</span></th>
-    <th onclick="sortMatrix('cPractice')">C Practice <span class="sort-arrow">${arrow('cPractice')}</span></th>
-    <th onclick="sortMatrix('format')">Format <span class="sort-arrow">${arrow('format')}</span></th>
+    <th scope="col" aria-sort="${ariaSort('letter')}"><button onclick="sortMatrix('letter')">ID <span class="sort-arrow" aria-hidden="true">${arrow('letter')}</span></button></th>
+    <th scope="col" aria-sort="${ariaSort('theme')}"><button onclick="sortMatrix('theme')">M Theme <span class="sort-arrow" aria-hidden="true">${arrow('theme')}</span></button></th>
+    <th scope="col" aria-sort="${ariaSort('mPractice')}"><button onclick="sortMatrix('mPractice')">M Practice <span class="sort-arrow" aria-hidden="true">${arrow('mPractice')}</span></button></th>
+    <th scope="col" aria-sort="${ariaSort('cTheme')}"><button onclick="sortMatrix('cTheme')">C Theme <span class="sort-arrow" aria-hidden="true">${arrow('cTheme')}</span></button></th>
+    <th scope="col" aria-sort="${ariaSort('cPractice')}"><button onclick="sortMatrix('cPractice')">C Practice <span class="sort-arrow" aria-hidden="true">${arrow('cPractice')}</span></button></th>
+    <th scope="col" aria-sort="${ariaSort('format')}"><button onclick="sortMatrix('format')">Format <span class="sort-arrow" aria-hidden="true">${arrow('format')}</span></button></th>
     <th>M Code</th><th>C Code</th><th style="text-align:center">Downloads</th>
   </tr></thead><tbody>${data.map(r=>`<tr>
-    <td>${r.letter}</td><td>${r.theme}</td><td>${r.mPractice}</td><td>${r.cTheme}</td><td>${r.cPractice}</td>
+    <td><a href="#pair-${r.letter.toLowerCase()}" style="color:var(--sage-700);font-weight:700">${r.letter}</a></td><td>${r.theme}</td><td>${r.mPractice}</td><td>${r.cTheme}</td><td>${r.cPractice}</td>
     <td>${r.format}</td><td><span class="m-code">${r.m}</span></td><td><span class="c-code">${r.c}</span></td>
     <td style="text-align:center;white-space:nowrap">
-      <a style="display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;margin:1px;font-size:11px;border-radius:4px;background:var(--sage-50);color:var(--sage-700);text-decoration:none" href="${BASE}pdfs/${r.m}.pdf" download onclick="trackDl('pdf','${r.m}')" title="M PDF">📄</a>
-      <a style="display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;margin:1px;font-size:11px;border-radius:4px;background:var(--sage-50);color:var(--sage-700);text-decoration:none" href="${BASE}audios/${r.m}.mp3" download onclick="trackDl('audio','${r.m}')" title="M Audio">▶</a>
-      <a style="display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;margin:1px;font-size:11px;border-radius:4px;background:var(--amber-50);color:var(--amber-700);text-decoration:none" href="${BASE}pdfs/${r.c}.pdf" download onclick="trackDl('pdf','${r.c}')" title="C PDF">📄</a>
-      <a style="display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;margin:1px;font-size:11px;border-radius:4px;background:var(--amber-50);color:var(--amber-700);text-decoration:none" href="${BASE}audios/${r.c}.mp3" download onclick="trackDl('audio','${r.c}')" title="C Audio">▶</a>
+      <a style="display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;margin:1px;font-size:11px;border-radius:4px;background:var(--sage-50);color:var(--sage-700);text-decoration:none" href="${BASE}pdfs/${r.m}.pdf" download onclick="trackDl('pdf','${r.m}')" aria-label="Download mindfulness script, pairing ${r.letter}" title="M PDF">📄</a>
+      <a style="display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;margin:1px;font-size:11px;border-radius:4px;background:var(--sage-50);color:var(--sage-700);text-decoration:none" href="${BASE}audios/${r.m}.mp3" download onclick="trackDl('audio','${r.m}')" aria-label="Download mindfulness audio, pairing ${r.letter}" title="M Audio">⬇</a>
+      <a style="display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;margin:1px;font-size:11px;border-radius:4px;background:var(--amber-50);color:var(--amber-700);text-decoration:none" href="${BASE}pdfs/${r.c}.pdf" download onclick="trackDl('pdf','${r.c}')" aria-label="Download control script, pairing ${r.letter}" title="C PDF">📄</a>
+      <a style="display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;margin:1px;font-size:11px;border-radius:4px;background:var(--amber-50);color:var(--amber-700);text-decoration:none" href="${BASE}audios/${r.c}.mp3" download onclick="trackDl('audio','${r.c}')" aria-label="Download control audio, pairing ${r.letter}" title="C Audio">⬇</a>
     </td>
   </tr>`).join('')}</tbody>`;
 }
 function sortMatrix(col){matrixSort=matrixSort.col===col?{col,asc:!matrixSort.asc}:{col,asc:true};renderMatrix();}
 
 // ═══ NAV / PAGES / CITATION ═══
-function showPage(id){
-  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-  document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active'));
-  document.getElementById('page-'+id).classList.add('active');
-  const btn=document.querySelector(`[data-page="${id}"]`);if(btn)btn.classList.add('active');
-  window.scrollTo(0,0);
+// Every page and pairing has its own address (#library, #pair-f), so links and the Back button work.
+const PAGES=['home','how-to-use','library','matrix','results','team','build','methodology'];
+function openPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='page-'+id));
+  document.querySelectorAll('.nav-link').forEach(l=>{const on=l.dataset.page===id;l.classList.toggle('active',on);on?l.setAttribute('aria-current','page'):l.removeAttribute('aria-current');});
+  document.getElementById('nav-links').classList.remove('open');document.getElementById('nav-toggle').setAttribute('aria-expanded','false');
+  const h=document.querySelector(`.nav-link[data-page="${id}"]`);document.title=id==='home'?'SOMA — Standardized Open-source Mindfulness Architecture':`${h?h.textContent:'SOMA'} — SOMA`;
 }
+function route(){
+  const h=location.hash.slice(1),pair=/^pair-([a-p])$/i.exec(h);
+  if(pair){openPage('matrix');renderPair(pair[1].toUpperCase());document.getElementById('pair-pick').scrollIntoView({block:'start'});return;}
+  if(h==='license'){openPage('build');document.getElementById('license-section').scrollIntoView();return;}
+  if(/^m[1-5]$/.test(h)){openPage('methodology');document.getElementById(h).scrollIntoView();return;}
+  openPage(PAGES.includes(h)?h:'home');window.scrollTo(0,0);
+}
+function showPage(id){if(location.hash==='#'+id)route();else location.hash=id;}
+
+// ═══ PAIRING PANEL ═══
+const FULL_CI_INCLUDES_ZERO=['A','C','E']; // SOMA manuscript R1, pairing-level estimates
+function methodsText(r){return `Participants listened to one SOMA v1.0 session (Sparacio et al., 2026), about 12 minutes long, in English. The mindfulness session was ${r.m} (${r.theme.split(' (')[0]}, ${r.mPractice}). The active control was ${r.c} (${r.cTheme.split(' (')[0]}, ${r.cPractice}). Both sessions share the same structure, length and narrator. Materials: https://somamindfulness.org/#pair-${r.letter.toLowerCase()}`;}
+function pairSide(r,c){
+  const code=c?r.c:r.m,p=(c?C_PRACTICES:M_PRACTICES).find(x=>x.letter===r.letter),t=c?r.cTheme:r.theme;
+  return `<div class="pair-side ${c?'c':''}"><code>${code}</code><h4>${c?'Active control':'Mindfulness'}: ${c?r.cPractice:r.mPractice}</h4><p>${p?p.desc:''}</p><p>Introduction: ${t}. Full session: about 12 minutes.</p><div class="pair-act"><button onclick="togglePlay('${code}',this)" aria-label="Listen, ${code}">▶</button><a href="${BASE}audios/${code}.mp3" download onclick="trackDl('audio','${code}')">Audio (MP3)</a><a href="${BASE}pdfs/${code}.pdf" download onclick="trackDl('pdf','${code}')">Script (PDF)</a></div></div>`;
+}
+function renderPair(letter){
+  const r=MATRIX.find(x=>x.letter===letter)||MATRIX[0];
+  document.getElementById('pair-pick').innerHTML=MATRIX.map(x=>`<a href="#pair-${x.letter.toLowerCase()}" title="${x.mPractice} / ${x.cPractice}" aria-label="Pairing ${x.letter}: ${x.mPractice} and ${x.cPractice}"${x.letter===r.letter?' aria-current="true"':''}>${x.letter}</a>`).join('');
+  const note=FULL_CI_INCLUDES_ZERO.includes(r.letter)?'In the validation trial, this pairing pointed in the predicted direction, but its 95% interval included zero. Include a manipulation check, or consider another pairing if you need only one.':'In the validation trial, this pairing separated in the predicted direction and its 95% interval excluded zero. With 9–13 people per condition, its size is still uncertain.';
+  document.getElementById('pair-panel').innerHTML=`<h3>Pairing ${r.letter}</h3><p class="pair-sub">${r.format} practice. Use both sessions together to keep the comparison matched.</p><div class="pair-two">${pairSide(r,false)}${pairSide(r,true)}</div><p class="pair-note">${note}</p><div class="pair-cite"><p id="pair-methods">${methodsText(r)}</p><button onclick="copyText(document.getElementById('pair-methods').textContent,this)">Copy methods sentence</button></div>`;
+}
+function copyText(text,btn){
+  const was=btn.textContent,done=ok=>{btn.textContent=ok?'Copied ✓':'Press Ctrl+C to copy';setTimeout(()=>btn.textContent=was,2000);};
+  if(navigator.clipboard)navigator.clipboard.writeText(text).then(()=>done(true),()=>done(false));else done(false);
+}
+
 function scrollToSection(id,e){
   if(e){document.querySelectorAll('.method-nav-item').forEach(i=>i.classList.remove('active'));e.target.classList.add('active');}
   document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'start'});
@@ -1547,8 +1666,8 @@ let currentAudio=null,currentBtn=null;
 function trackDl(type,id){if(typeof gtag==='function')gtag('event','download',{file_type:type,file_name:id});}
 function togglePlay(id,btn){
   if(currentAudio&&currentBtn===btn){
-    if(currentAudio.paused){currentAudio.play();btn.textContent='⏸';}
-    else{currentAudio.pause();btn.textContent='▶';}
+    if(currentAudio.paused){currentAudio.play();btn.textContent='⏸';btn.setAttribute('aria-pressed','true');}
+    else{currentAudio.pause();btn.textContent='▶';btn.setAttribute('aria-pressed','false');}
     return;
   }
   if(currentAudio){currentAudio.pause();if(currentBtn)currentBtn.textContent='▶';}
@@ -1556,9 +1675,9 @@ function togglePlay(id,btn){
   currentBtn=btn;
   btn.textContent='…';
   currentAudio.play().then(()=>{
-    btn.textContent='⏸';
+    btn.textContent='⏸';btn.setAttribute('aria-pressed','true');
     if(typeof gtag==='function')gtag('event','audio_play',{file_name:id});
-  }).catch(()=>{btn.textContent='▶';});
+  }).catch(()=>{btn.textContent='▶';btn.title='Playback failed. Try the download.';currentAudio=null;currentBtn=null;});
   currentAudio.onended=()=>{btn.textContent='▶';currentAudio=null;currentBtn=null;};
 }
 
@@ -1589,7 +1708,9 @@ function renderDeployments(){
   list.innerHTML=SOMA_DEPLOYMENTS.map(d=>`<li class="reg-deploy-item"><strong>${esc(d.title)}</strong>${esc(d.institution)}${d.country?', '+esc(d.country):''}<br><span style="font-family:var(--font-mono);font-size:10.5px">${esc(d.status)}${d.language?' · '+esc(d.language):''}${d.configuration?' · '+esc(d.configuration):''}</span>${link(d.preregistration,'Preregistration')}${link(d.publication,'Publication')}</li>`).join('');
   box.hidden=false;
 }
-renderLibrary();renderMatrix();initRegistryLinks();renderDeployments();
+renderLibrary();renderMatrix();renderPair('A');initRegistryLinks();renderDeployments();filterLibrary();
+document.getElementById('nav-toggle').addEventListener('click',e=>{const o=document.getElementById('nav-links').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o);});
+window.addEventListener('hashchange',route);route();
 </script>
 </body>
 </html>
